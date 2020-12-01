@@ -5,7 +5,7 @@ Our progress notebook is available [here](https://github.com/B2RJ/Data-Visualiza
 
 Our Scoping document is available [here](https://github.com/B2RJ/Data-Visualization-Anthropocene/wiki/Scoping-document).
 
-Our finals sketches is available [here](https://github.com/B2RJ/Data-Visualization-Anthropocene/wiki/Final-Sketch).
+Our finals sketches is available [here](https://github.com/B2RJ/Data-Visualization-Anthropocene/wiki/Finals-Sketches).
 
 
 
