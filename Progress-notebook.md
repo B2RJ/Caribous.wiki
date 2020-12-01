@@ -3,9 +3,9 @@ The historique of our progression is available here.
 # Week 1 : 
 
 * Composition of the group. 
-* Choice of subject. 
+* Choice of subject : energy sources. 
 * Discussion of the content.
 
 # Week 2 : 
-
-* Writing the final sketch
+* Change of subject : caribous tracking!
+* Drawing sketches
