@@ -4,7 +4,7 @@ Nous allons présenter ici les différentes visualisations du projet.
 
 Dans un premier temps, l'utilisateur sera guidé sur la carte ci-dessous. La partie gauche de l'écran représente la carte de la région et affichera les différentes données. La partie droite contiendra la légende de la carte ainsi que du texte expliquant le contexte. Deux boutons sont présents en-dessous afin de naviguer entre les différentes vues. Un fil d'Ariane sera également présent afin de naviguer aisément entre les vues.  
 
-![Scenario et visualisation](https://github.com/B2RJ/Data-Visualization-Anthropocene/blob/main/images/wiki/sketches/Scenarion_et_visualisation.png)
+![Scenario et visualisation](https://github.com/B2RJ/Data-Visualization-Anthropocene/blob/main/images/wiki/sketches/Scenario_et_visualisation.png)
 
 ## Trajectoire d'évolution des troupeaux
 
