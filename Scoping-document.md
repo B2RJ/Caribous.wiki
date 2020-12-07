@@ -52,7 +52,9 @@ Pour la visualisation, nous allons nous inspirer de la première visualisation d
 <p align="center">
   <img src="https://alaska.usgs.gov/products/data/tracking/blueWingedTeal_USGS_ASC_argos/blueWingedTeal_USGS_ASC_argos_all_animals_animation_geo_v13.gif">
 </p>
+
 ## Organisation
+
 ### Moyens de communications
 
 Pour communiquer, nous utiliserons Discord, et nous réaliserons des séances de travail à quatre en peer programming.
