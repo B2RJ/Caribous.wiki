@@ -4,7 +4,7 @@ Le caribou (aussi appelé renne en Europe) est une espèce menacée. Nous souhai
 
 ## À qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?
 
-Bien qu'en priorité destinée aux habitants de Colombie Britannique, la visualisation s'adresse également à toute personne susceptible de vouloir réduire son empreinte écologique, mais également faire prendre conscience au gens via un exemple local concret l'impacte de l'homme sur l'écosystème.
+Bien qu'en priorité destinée aux habitants de Colombie Britannique, la visualisation s'adresse également à toute personne susceptible de vouloir réduire son empreinte écologique, mais également faire prendre conscience au gens via un exemple local concret l'impacte de l'homme sur l'environnement.
 
 Notre visualisation réalisera les tâches suivantes:
 
