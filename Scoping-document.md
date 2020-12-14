@@ -26,7 +26,7 @@ Ces tâches, très générales, seront implicitement liées à notre visualisati
 
 ### Caribou Location Tracking
 
-Il s'agit des principales données (disponibles [ici](https://www.kaggle.com/jessemostipak/caribou-location-tracking)) sur lesquelles s'appuie notre projet. Elles relatent la localisation des caribous en Colombie Britannique, de 1998 à 2016. Celles-ci sont décomposées en deux fichiers CSV :
+Il s'agit des principales données (disponibles [ici](https://www.kaggle.com/jessemostipak/caribou-location-tracking)) sur lesquelles s'appuie notre projet. Elles relatent la localisation des caribous en Colombie Britannique, de 1988 à 2016. Celles-ci sont décomposées en deux fichiers CSV :
 
 #### individuals.csv
 Ce fichier recense les positions où les caribous ont été pucés ainsi que leur cause de mort. Pour les femelles, il est également indiqué si elles sont enceintes ou non. Pour ce fichier, nous avons peu de données en comparaison avec le nombre de caribous, sur les causes de mortalités. En revanche, l’ajout des caribous ne suit pas la filiation des caribous déjà enregistrés. Les concepteurs de la base de données ajoutent de nouveau caribou dans la base de données par troupeau.
