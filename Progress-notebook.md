@@ -1,4 +1,4 @@
-The historique of our progression is available here. 
+L'historique de notre travail est disponible ici. 
 
 # Semaine 1 : (23 - 29 novembre)
 
