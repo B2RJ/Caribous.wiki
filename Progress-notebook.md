@@ -1,11 +1,32 @@
 The historique of our progression is available here. 
 
-# Week 1 : 
+# Semaine 1 : (23 - 29 novembre)
 
-* Composition of the group. 
-* Choice of subject : energy sources. 
-* Discussion of the content.
+* Composition du groupe
+* Choix du sujet : Sources d'énergies
+* Discussion sur le contenu
 
-# Week 2 : 
-* Change of subject : caribous tracking!
-* Drawing sketches
+# Semaine 2 : (30 novembre - 6 décembre)
+
+* Changement de sujet : Tracking des caribous
+* Conception des visualisations
+* Récupération des données
+* Travail sur le document de cadrage
+
+# Semaine 3 : (7 - 13 décembre)
+
+* Travail sur le document de cadrage
+* Peer-review sur le document de cadrage de l'autre groupe
+
+# Semaine 4 : (14 - 20 décembre)
+
+* Traitement des données
+
+# Semaine 5 : (21 - 27 décembre)
+
+# Semaine 6 : (28 décembre - 3 janvier)
+
+* Mise en place de l'architecture du projet
+* Réalisation de la visualisation de la trajectoire
+* Changement du format des données pour le fichier de la température 
+* Réalisation de la visualisation de la température
