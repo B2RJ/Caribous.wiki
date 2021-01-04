@@ -30,3 +30,8 @@ L'historique de notre travail est disponible ici.
 * Réalisation de la visualisation de la trajectoire
 * Changement du format des données pour le fichier de la température 
 * Réalisation de la visualisation de la température
+
+
+# Semaine 7 : (4 - 10 janvier)
+
+# Réalisation de la visualisation des grossesses
