@@ -35,3 +35,4 @@ L'historique de notre travail est disponible ici.
 # Semaine 7 : (4 - 10 janvier)
 
 * Réalisation de la visualisation des grossesses
+* Réalisation de la visualisation des causes de mortalité par année
