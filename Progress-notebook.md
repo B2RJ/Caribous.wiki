@@ -36,3 +36,4 @@ L'historique de notre travail est disponible ici.
 
 * Réalisation de la visualisation des grossesses
 * Réalisation de la visualisation des causes de mortalité par année
+* Progression sur la visualisation des tendances des troupeaux de caribous
