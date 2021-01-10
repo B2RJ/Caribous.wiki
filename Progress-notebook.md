@@ -34,7 +34,7 @@ L'historique de notre travail est disponible ici.
 
 # Semaine 7 : (4 - 10 janvier)
 
-* Réalisation de la visualisation des grossesses
+* Réalisation de la visualisation des grossesses (qui n'a pas été gardée)
 * Réalisation de la visualisation des causes de mortalité par année
 * Réalisation de la visualisation des tendances des troupeaux de caribous
 * Amélioration de la visualisation de la trajectoire de chaque troupeaux 
