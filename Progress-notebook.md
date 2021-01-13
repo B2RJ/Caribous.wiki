@@ -39,3 +39,11 @@ L'historique de notre travail est disponible ici.
 * Réalisation de la visualisation des tendances des troupeaux de caribous
 * Amélioration de la visualisation de la trajectoire de chaque troupeaux 
 * Création de la page qui regroupe toutes les visualisations
+
+# Semaine 8 : (11 - 13 janvier)
+
+* Finalisation des visualisations
+* Mise en commun des visualisations
+* Gestion du front-end
+* Ajout de la synthèse vocale
+* Publication sur GitHub Pages
