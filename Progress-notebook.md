@@ -47,3 +47,10 @@ L'historique de notre travail est disponible ici.
 * Gestion du front-end
 * Ajout de la synthèse vocale
 * Publication sur GitHub Pages
+
+# Semaine 8 (bis) : (13 - 15 janvier)
+
+* Création de la vue globale
+* Synchronisation du chargement des légendes par rapport aux visualisations
+* Ajout d'interactivité sur la vue globale
+* Responsive du mode présentation (ne concerne pas le mode avancé)
